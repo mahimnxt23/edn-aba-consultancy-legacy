@@ -2,6 +2,18 @@
 
 An early version of the ABA Consultancy website, from December 2024. It was a team project at EDN, where I worked as an intern. A newer version replaced it, and this repo is kept only as a record.
 
+## Screenshots
+
+The logo and some pictures are missing in this early version.
+
+![Home page](docs/screenshots/home.jpg)
+
+![Packages](docs/screenshots/packages.jpg)
+
+<p>
+  <img src="docs/screenshots/phone.jpg" width="260" alt="Home page on a phone">
+</p>
+
 ## Pages
 
 Home, about us, team, services, packages, FAQ, contact and booking a consultation.
